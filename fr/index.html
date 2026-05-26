@@ -1,333 +1,279 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Esther SY CHOI - Portfolio</title>
-    <link rel="stylesheet" href="../style.css" />
-    <link rel="stylesheet" href="../mediaqueries.css" />
-  </head>
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Esther SY CHOI - Portfolio</title>
+		<link rel="stylesheet" href="../style.css" />
+		<link rel="stylesheet" href="../mediaqueries.css" />
+	</head>
 
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Esther SY CHOI</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">À propos</a></li>
-          <li><a href="#projects">Projets</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li class="language-selector">
-            <span class="current-flag">🇫🇷</span>
-            <div class="language-dropdown">
-              <a href="../index.html" class="language-option">🇬🇧</a>
-              <a href="../kor/index.html" class="language-option">🇰🇷</a>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <ul>
-            <li><a href="#about" onclick="toggleMenu()">À propos</a></li>
-            <li><a href="#projects" onclick="toggleMenu()">Projets</a></li>
-            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-            <li style="text-align: center;">
-              <a href="../index.html" style="display: inline; padding: 5px;">🇬🇧</a>
-              <a href="../kor/index.html" style="display: inline; padding: 5px;">🇰🇷</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="../assets/my_photo.jpg" alt="esychoi profile picture" />
-      </div>
-      <div class="section__text">
-        <h1 class="title">Esther Sun Young CHOI</h1>
-        <p class="section__text__p2">DataOps Manager <br /> à <a href="https://foodpang.co/" target="_blank">Foodpang</a></p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('../assets/resume.pdf')"
-          >
-            Voir le CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='#contact'">
-            Contact
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="../assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="window.open('https://linkedin.com/in/esychoi')"
-          />
-          <img
-            src="../assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="window.open('https://github.com/esychoi')"
-          />
-        </div>
-      </div>
-      <img
-        src="../assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='#about'"
-      />
-    </section>
-    <section id="about">
-      <p class="section__text__p1">En savoir plus</p>
-      <h1 class="title">À propos</h1>
-      <div class="section-container">
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="../assets/award-solid.svg"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Expérience</h3>
-              <p>2+ years
-                <br />
-                DataOps Manager à <a href="https://surromind.ai/" target="_blank">Foodpang</a> (Septembre 2025 - )
-                <br />
-                ML Engineer à <a href="https://surromind.ai/" target="_blank">Surromind</a> (Mars 2023 - Août 2025)</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="../assets/user-graduate-solid.svg"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Formation</h3>
-              <p>
-                Master Informatique - Data Science (2021-2023)
-                <br />
-                Double Licence Mathématiques & Informatique (2018-2021)
-                <br />
-                <a href="https://www.sorbonne-universite.fr/" target="_blank">Sorbonne Université  </a> (Paris, France)
-              </p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Je suis DataOps Manager à Foodpang, une startup basée à Séoul, en Corée du Sud, specialisée dans les modèles de langues (LLMs).
-              Née en France, j'ai étudié les mathématiques et l'informatique à Sorbonne Université, acquérant ainsi une maîtrise solide des principes fondamentaux de l'IA moderne.
-              <br />
-              Aujourd'hui, je mets mon expertise au service d'un objectif clair: démocratiser l'IA afin de la rendre accessible à tous, en créant des solutions impactantes répondant à des besoins complexes réels.
-            </p>
-          </div>
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="../assets/brain-solid.svg"
-                alt="Hard skills icon"
-                class="icon"
-              />
-              <h3>Hard skills</h3>
-              <p>
-                <strong>Programmation:</strong> <img src="https://img.shields.io/badge/Python-white?logo=python"/> <img src="https://img.shields.io/badge/R-white?logo=r&logoColor=5090ff"/> <img src="https://img.shields.io/badge/C-white?logo=C"/>
-                <br />
-                <strong>Frameworks:</strong> <img src="https://img.shields.io/badge/Pytorch-white?logo=pytorch"/> <img src="https://img.shields.io/badge/Tensorflow-white?logo=tensorflow"/> <img src="https://img.shields.io/badge/FastAPI-white?logo=fastapi"/>
-                <br />
-                <strong>Bases de données:</strong> <img src="https://img.shields.io/badge/Milvus-white?logo=milvus"/> <img src="https://img.shields.io/badge/MySQL-white?logo=mysql"/>
-                <br />
-                <strong>Outils:</strong> <img src="https://img.shields.io/badge/Git-white?logo=git"/> <img src="https://img.shields.io/badge/Docker-white?logo=docker"/>
-              </p>
-            </div>
-            <div class="details-container">
-              <img
-                src="../assets/social.png"
-                alt="Soft skills icon"
-                class="icon"
-              />
-              <h3>Soft skills</h3>
-              <p>
-                <strong>Langues:</strong> Français (natif), Coréen (natif), Anglais (niveau C1)
-                <br />
-                <strong>Points forts:</strong> Initiative, Apprentissage rapide, Esprit logique et créatif
-                <br />
-                <strong>Activités:</strong> Randonnée, Course, Tir à l'arc, Guitare
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="../assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Parcourez mes principaux</p>
-      <h1 class="title">Projets</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="../assets/llm-translation-us-fr.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Traduction et LLM</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='./projects.html#llm-translation'"
-              >
-                Détails
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="../assets/chatbot-faq.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Manuel scolaire intelligent</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='./projects.html#ai-textbook'"
-              >
-                Détails
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="../assets/signal-graph.jpg"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Analyse de signaux</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='./projects.html#sound-vibration-analysis'"
-              >
-                Détails
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="../assets/robot-arm.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Bras robotique</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='./projects.html#robot-arm'"
-              >
-                Détails
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="../assets/excavator.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Pelle hydraulique intelligente</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='./projects.html#ai-excavator'"
-              >
-                Détails
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="../assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Restons en</p>
-      <h1 class="title">Contact</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="../assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p>
-            <a href="mailto:esther-sunyoung.choi@protonmail.com"
-              >esther-sunyoung.choi@protonmail.com</a
-            >
-          </p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="../assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/esychoi">LinkedIn/esychoi</a></p>
-        </div>
-      </div>
-    </section>
+	<body>
+		<nav id="desktop-nav">
+			<div class="logo">Esther SY CHOI</div>
+			<div>
+				<ul class="nav-links">
+					<li><a href="#about">À propos</a></li>
+					<li><a href="#projects">Projets</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li class="language-selector">
+						<span class="current-flag">🇫🇷</span>
+						<div class="language-dropdown">
+							<a href="../index.html" class="language-option">🇬🇧</a>
+							<a href="../kor/index.html" class="language-option">🇰🇷</a>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</nav>
+		<nav id="hamburger-nav">
+			<div class="hamburger-menu">
+				<div class="hamburger-icon" onclick="toggleMenu()">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+				<div class="menu-links">
+					<ul>
+						<li><a href="#about" onclick="toggleMenu()">À propos</a></li>
+						<li><a href="#projects" onclick="toggleMenu()">Projets</a></li>
+						<li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+						<li style="text-align: center">
+							<a href="../index.html" style="display: inline; padding: 5px">🇬🇧</a>
+							<a href="../kor/index.html" style="display: inline; padding: 5px">🇰🇷</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<section id="profile">
+			<div class="section__pic-container">
+				<img src="../assets/my_photo.jpg" alt="esychoi profile picture" />
+			</div>
+			<div class="section__text">
+				<h1 class="title">Esther Sun Young CHOI</h1>
+				<p class="section__text__p2">
+					AI Engineer <br />
+					à <a href="https://foodpang.co/" target="_blank">Foodpang</a>
+				</p>
+				<div class="btn-container">
+					<button class="btn btn-color-2" onclick="window.open('../assets/resume.pdf')">Voir le CV</button>
+					<button class="btn btn-color-1" onclick="location.href = '#contact'">Contact</button>
+				</div>
+				<div id="socials-container">
+					<img
+						src="../assets/linkedin.png"
+						alt="My LinkedIn profile"
+						class="icon"
+						onclick="window.open('https://linkedin.com/in/esychoi')"
+					/>
+					<img
+						src="../assets/github.png"
+						alt="My Github profile"
+						class="icon"
+						onclick="window.open('https://github.com/esychoi')"
+					/>
+				</div>
+			</div>
+			<img src="../assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href = '#about'" />
+		</section>
+		<section id="about">
+			<p class="section__text__p1">En savoir plus</p>
+			<h1 class="title">À propos</h1>
+			<div class="section-container">
+				<div class="about-details-container">
+					<div class="about-containers">
+						<div class="details-container">
+							<img src="../assets/award-solid.svg" alt="Experience icon" class="icon" />
+							<h3>Expérience</h3>
+							<p>
+								2+ years
+								<br />
+								DataOps & LLM Engineer à
+								<a href="https://foodpang.co/" target="_blank">Foodpang</a>
+								(Sep - Nov 2025)
+								<br />
+								ML Engineer à
+								<a href="https://surromind.ai/" target="_blank">Surromind</a>
+								(Fév 2023 - Août 2025)
+							</p>
+						</div>
+						<div class="details-container">
+							<img src="../assets/user-graduate-solid.svg" alt="Education icon" class="icon" />
+							<h3>Formation</h3>
+							<p>
+								Master Informatique - Data Science (2021-2023)
+								<br />
+								Double Licence Mathématiques & Informatique (2018-2021)
+								<br />
+								<a href="https://www.sorbonne-universite.fr/" target="_blank">Sorbonne Université </a>
+								(Paris, France)
+							</p>
+						</div>
+					</div>
+					<div class="text-container">
+						<p>
+							Je suis AI Engineer, avec 3 ans d'expérience dans le développement de solutions IA sur mesure. J'ai étudié
+							les Mathématiques, l'Informatique et la Data Science à Sorbonne Université. J'ai participé à de nombreux
+							projets d'intégration de modèles d'IA et de LLMs, acquérant une compréhension approfondie des principes
+							fondamentaux de l'IA moderne, et des compétences solides en MLOps et LLMs.
+							<br />
+							Aujourd'hui, je mets mon expertise au service d'un objectif clair: démocratiser l'IA afin de la rendre
+							accessible à tous, en créant des solutions impactantes répondant à des besoins complexes réels.
+						</p>
+					</div>
+					<div class="about-containers">
+						<div class="details-container">
+							<img src="../assets/brain-solid.svg" alt="Hard skills icon" class="icon" />
+							<h3>Hard skills</h3>
+							<p>
+								<strong>Programmation:</strong>
+								<img src="https://img.shields.io/badge/Python-white?logo=python" />
+								<img src="https://img.shields.io/badge/R-white?logo=r&logoColor=5090ff" />
+								<img src="https://img.shields.io/badge/C-white?logo=C" />
+								<br />
+								<strong>Frameworks:</strong>
+								<img src="https://img.shields.io/badge/Pytorch-white?logo=pytorch" />
+								<img src="https://img.shields.io/badge/Tensorflow-white?logo=tensorflow" />
+								<img src="https://img.shields.io/badge/FastAPI-white?logo=fastapi" />
+								<br />
+								<strong>Bases de données:</strong>
+								<img src="https://img.shields.io/badge/Milvus-white?logo=milvus" />
+								<img src="https://img.shields.io/badge/MySQL-white?logo=mysql" />
+								<br />
+								<strong>Outils:</strong>
+								<img src="https://img.shields.io/badge/Git-white?logo=git" />
+								<img src="https://img.shields.io/badge/Docker-white?logo=docker" />
+							</p>
+						</div>
+						<div class="details-container">
+							<img src="../assets/social.png" alt="Soft skills icon" class="icon" />
+							<h3>Soft skills</h3>
+							<p>
+								<strong>Langues:</strong> Français (natif), Coréen (natif), Anglais (niveau C1)
+								<br />
+								<strong>Points forts:</strong> Initiative, Attention aux détails, Focus sur les résultats, Esprit
+								analytique
+								<br />
+								<strong>Activités:</strong> Randonnée, Course, Tir à l'arc, Guitare
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<img src="../assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href = '#projects'" />
+		</section>
+		<section id="projects">
+			<p class="section__text__p1">Parcourez mes principaux</p>
+			<h1 class="title">Projets</h1>
+			<div class="experience-details-container">
+				<div class="about-containers">
+					<div class="details-container color-container">
+						<div class="article-container">
+							<img src="../assets/llm-translation-us-fr.png" alt="Project 3" class="project-img" />
+						</div>
+						<h2 class="experience-sub-title project-title">Traduction et LLM</h2>
+						<div class="btn-container">
+							<button class="btn btn-color-2 project-btn" onclick="location.href = './projects.html#llm-translation'">
+								Détails
+							</button>
+						</div>
+					</div>
+					<div class="details-container color-container">
+						<div class="article-container">
+							<img src="../assets/chatbot-faq.png" alt="Project 2" class="project-img" />
+						</div>
+						<h2 class="experience-sub-title project-title">Manuel scolaire intelligent</h2>
+						<div class="btn-container">
+							<button class="btn btn-color-2 project-btn" onclick="location.href = './projects.html#ai-textbook'">
+								Détails
+							</button>
+						</div>
+					</div>
+					<div class="details-container color-container">
+						<div class="article-container">
+							<img src="../assets/signal-graph.jpg" alt="Project 1" class="project-img" />
+						</div>
+						<h2 class="experience-sub-title project-title">Analyse de signaux</h2>
+						<div class="btn-container">
+							<button
+								class="btn btn-color-2 project-btn"
+								onclick="location.href = './projects.html#sound-vibration-analysis'"
+							>
+								Détails
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="experience-details-container">
+				<div class="about-containers">
+					<div class="details-container color-container">
+						<div class="article-container">
+							<img src="../assets/robot-arm.png" alt="Project 2" class="project-img" />
+						</div>
+						<h2 class="experience-sub-title project-title">Bras robotique</h2>
+						<div class="btn-container">
+							<button class="btn btn-color-2 project-btn" onclick="location.href = './projects.html#robot-arm'">
+								Détails
+							</button>
+						</div>
+					</div>
+					<div class="details-container color-container">
+						<div class="article-container">
+							<img src="../assets/excavator.png" alt="Project 3" class="project-img" />
+						</div>
+						<h2 class="experience-sub-title project-title">Pelle hydraulique intelligente</h2>
+						<div class="btn-container">
+							<button class="btn btn-color-2 project-btn" onclick="location.href = './projects.html#ai-excavator'">
+								Détails
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<img src="../assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href = '#contact'" />
+		</section>
+		<section id="contact">
+			<p class="section__text__p1">Restons en</p>
+			<h1 class="title">Contact</h1>
+			<div class="contact-info-upper-container">
+				<div class="contact-info-container">
+					<img src="../assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+					<p>
+						<a href="mailto:esther-sunyoung.choi@protonmail.com">esther-sunyoung.choi@protonmail.com</a>
+					</p>
+				</div>
+				<div class="contact-info-container">
+					<img src="../assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+					<p>
+						<a href="https://www.linkedin.com/in/esychoi">LinkedIn/esychoi</a>
+					</p>
+				</div>
+			</div>
+		</section>
 
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">À propos</a></li>
-            <!-- <li><a href="#experience">Experience</a></li> -->
-            <li><a href="#projects">Projets</a></li>
-            <!-- <li><a href="#skills">Skills</a></li> -->
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <img
-        src="../assets/arrow.png"
-        alt="Arrow icon"
-        class="icon rotated-arrow"
-        onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-      />
-      <p>Copyright &#169; 2025 Esther Sun Young CHOI. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+		<footer>
+			<nav>
+				<div class="nav-links-container">
+					<ul class="nav-links">
+						<li><a href="#about">À propos</a></li>
+						<!-- <li><a href="#experience">Experience</a></li> -->
+						<li><a href="#projects">Projets</a></li>
+						<!-- <li><a href="#skills">Skills</a></li> -->
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</div>
+			</nav>
+			<img
+				src="../assets/arrow.png"
+				alt="Arrow icon"
+				class="icon rotated-arrow"
+				onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+			/>
+			<p>Copyright &#169; 2025 Esther Sun Young CHOI. All Rights Reserved.</p>
+		</footer>
+		<script src="script.js"></script>
+	</body>
 </html>
